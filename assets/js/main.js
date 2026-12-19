@@ -9,7 +9,7 @@
     { id: 'cherub-heart-locket', cat: 'relics', name: 'cherub heart locket', opt: 'silver 925', sub: '케루빔 하트 로켓 목걸이', price: 42000, was: 46000, img: 'prod-collar.jpg', colors: ['silver'] },
     { id: 'rosary-cross-earring', cat: 'relics', name: 'rosary cross earring', opt: 'unbalance', sub: '로사리오 크로스 언밸런스 귀걸이', price: 19000, img: 'prod-wing.jpg', colors: ['silver'] },
     { id: 'cloud-lace-shrug', cat: 'ribbons', name: 'cloud lace shrug', opt: '재입고 예정', sub: '클라우드 레이스 볼레로', price: 89000, img: 'prod-claws.jpg', soldOut: true, colors: ['ivory'] },
-    { id: 'chapel-slip-dress', cat: 'ribbons', name: 'chapel slip dress', opt: 'ivory satin', sub: '채플 새틴 슬립 드레스', price: 128000, img: 'prod-jeans.jpg', colors: ['ivory'] },
+    { id: 'chapel-slip-dress', cat: 'ribbons', name: 'chapel slip dress', opt: 'ivory satin', sub: '채플 새틴 슬립 드레스', price: 128000, img: 'prod-wing.jpg', colors: ['ivory'] },
     { id: 'feather-wing-bag', cat: 'wings', name: 'feather wing bag', opt: 'mini', sub: '페더 윙 미니 백', price: 56000, was: 60000, img: 'prod-collar.jpg', colors: ['white'] },
     { id: 'wing-lace-socks', cat: 'ribbons', name: 'wing lace socks', opt: 'two colors', sub: '윙 레이스 삭스', price: 15000, img: 'prod-claws.jpg', colors: ['white', 'black'] },
     { id: 'halo-ring', cat: 'halos', name: 'halo ring', opt: 'free size', sub: '헤일로 링 (프리 사이즈)', price: 32000, img: 'prod-jeans.jpg', colors: ['silver'] }
@@ -133,7 +133,7 @@
   function product() {
     var p = byId(new URLSearchParams(location.search).get('id')) || PRODUCTS[0];
     document.title = p.name + ' — pale seraph';
-    var gallery = [p.img, 'main-photo.jpg', 'hero-satin.svg', PRODUCTS[(PRODUCTS.indexOf(p) + 3) % PRODUCTS.length].img];
+    var gallery = [p.img, 'main-photo.jpg', 'prod-collar.jpg', PRODUCTS[(PRODUCTS.indexOf(p) + 3) % PRODUCTS.length].img];
     var state = { img: 0, color: 0, qty: 1 };
     var main = $('#pd-main-img'), countEl = $('#pd-count'), thumbs = $('#thumbs');
     $('#pd-name').textContent = p.name;
