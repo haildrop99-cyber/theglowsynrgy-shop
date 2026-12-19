@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pale seraph</title>
+<meta name="description" content="pale seraph — angelcore accessory &amp; clothing">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="product" id="top">
+<div id="chrome-top"></div>
+<main>
+  <div class="pd">
+    <div>
+      <div class="pd-main"><img id="pd-main-img" src="" alt=""><span class="pd-count" id="pd-count"></span></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <div class="pd-info">
+      <h1 id="pd-name"></h1>
+      <p class="pd-sub" id="pd-sub"></p>
+      <p class="pd-price" id="pd-price"></p>
+      <p class="pd-label">color — <span id="pd-color"></span></p>
+      <div class="opts" id="opts"></div>
+      <div class="qty-row"><span>quantity</span>
+        <div class="stepper"><button type="button" id="dec" aria-label="수량 줄이기">−</button><span id="qty">1</span><button type="button" id="inc" aria-label="수량 늘리기">+</button></div>
+      </div>
+      <details class="acc" open><summary>details</summary><p>[상품 소재 · 디테일 설명]</p></details>
+      <details class="acc"><summary>size &amp; care</summary><p>[사이즈 정보]
+[세탁 · 보관 방법]</p></details>
+      <details class="acc"><summary>shipping &amp; return</summary><p>[배송 기간 · 배송비 · 교환/반품 안내]</p></details>
+      <div class="buy">
+        <button type="button" class="wish" id="wish" aria-pressed="false" aria-label="위시리스트"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.5" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+        <button type="button" class="add" id="add">ADD TO CART</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+  </div>
+  <section class="also"><p>you may also like</p><div class="grid" id="also-grid"></div></section>
+</main>
+<div id="chrome-bottom"></div>
+</body>
+</html>
