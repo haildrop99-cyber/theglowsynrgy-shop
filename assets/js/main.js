@@ -47,7 +47,7 @@
     var header =
       '<header class="site-header' + (overlay ? ' overlay' : '') + '"><div class="hd">' +
       '<a class="logo" href="index.html" aria-label="pale seraph home"><img src="' + IMG + 'logo-heart-sm.png" alt=""><span class="word">pale seraph</span></a>' +
-      '<nav class="nav" aria-label="main"><a href="index.html"' + cur('home') + '>pale seraph</a><a href="shop.html"' + cur('shop') + '>shop</a><a href="index.html#chapel">chapel</a><a href="#letters">letters</a><a href="#help">h-e-l-p</a></nav>' +
+      '<nav class="nav" aria-label="main"><a href="index.html"' + cur('home') + '>pale seraph</a><a href="shop.html"' + cur('shop') + '>shop</a><a href="index.html#chapel">chapel</a><a href="#letters">letters</a><a href="#help">help</a></nav>' +
       '<div class="icons"><button type="button" data-open-menu aria-label="검색 search">' + ICON.search + '</button><a href="#login" aria-label="로그인 log in">' + ICON.user + '</a><a href="cart.html" aria-label="장바구니 cart">' + ICON.bag + '<span class="badge" data-cart-count>0</span></a></div>' +
       '<div class="m-actions"><a href="cart.html">Cart: <span data-cart-count>0</span></a><button type="button" data-open-menu aria-expanded="false" aria-controls="menu">Menu</button></div>' +
       '</div></header>';
@@ -57,7 +57,7 @@
       '<button type="button" class="icon-btn" data-close-menu aria-label="메뉴 닫기 close">' + ICON.close + '</button></div>' +
       '<nav class="menu-nav" aria-label="menu"><a href="index.html">pale seraph</a><a href="shop.html">shop</a>' +
       '<div class="menu-sub">' + CATS.map(function (c) { return '<a href="shop.html#' + c + '">' + c + '</a>'; }).join('') + '</div>' +
-      '<a href="index.html#chapel">chapel</a><a href="#letters" data-close-menu>letters</a><a href="#help" data-close-menu>h-e-l-p</a></nav>' +
+      '<a href="index.html#chapel">chapel</a><a href="#letters" data-close-menu>letters</a><a href="#help" data-close-menu>help</a></nav>' +
       '<div class="menu-bottom"><form class="search" action="shop.html" role="search"><label for="q">Search</label><div class="search-row"><input id="q" name="q" type="search" placeholder="halo, pearl, ribbon…"><button type="submit" aria-label="검색">' + ICON.search + '</button></div></form>' +
       '<div class="menu-links"><div><a href="#login">Log in</a><a href="#mypage">Mypage</a><a href="#notice">Notice</a></div><div><a href="#kr">KR</a><a href="#en" class="muted">EN</a></div></div></div></div>';
     var footer =
