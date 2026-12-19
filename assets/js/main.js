@@ -33,11 +33,11 @@
 
   /* ---------- shared chrome ---------- */
   var ICON = {
-    search: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>',
-    user: '<svg width="16" height="16" viewBox="0 0 24 24" fill="#333" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>',
-    bag: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
-    close: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.4" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg>',
-    up: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>'
+    search: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0f0f0f" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>',
+    user: '<svg width="16" height="16" viewBox="0 0 24 24" fill="#0f0f0f" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>',
+    bag: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f0f0f" stroke-width="2.2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+    close: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f0f0f" stroke-width="1.4" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg>',
+    up: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0f0f0f" stroke-width="2" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>'
   };
 
   function chrome(page, overlay) {
